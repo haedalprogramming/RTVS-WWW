@@ -49,15 +49,15 @@ const PAGES = {
   guide: {
     path: 'guide.html',
     ko: {
-      title: '교사용 매뉴얼 | 로블록스 코딩 게임 Code Builder 12차시 커리큘럼',
+      title: '교사용 매뉴얼 | 로블록스 코딩 게임 Code Builder 커리큘럼',
       description:
-        '로블록스 코딩 게임 Code Builder의 12차시 커리큘럼으로 체험학습·방과후 코딩 수업을 준비하는 교사용 가이드입니다.',
+        '로블록스 코딩 게임 Code Builder의 커리큘럼으로 체험학습·방과후 코딩 수업을 준비하는 교사용 가이드입니다.',
       keywords: 'Code Builder 수업 가이드, 로블록스 코딩 게임, 로블록스 코딩 수업, 코딩 체험학습, 방과후 코딩',
     },
     en: {
-      title: "Teacher's Guide | Code Builder's 12-Lesson Roblox Coding Curriculum",
+      title: "Teacher's Guide | Code Builder's Roblox Coding Curriculum",
       description:
-        "A teacher's guide to running the Code Builder 12-lesson curriculum — the Roblox coding game — as a field trip or after-school class.",
+        "A teacher's guide to running the Code Builder curriculum — the Roblox coding game — as a field trip or after-school class.",
       keywords: 'Code Builder teaching guide, roblox coding game, roblox coding class, coding field trip, after-school coding',
     },
   },
