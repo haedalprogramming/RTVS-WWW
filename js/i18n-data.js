@@ -38,8 +38,8 @@ const T = {
     'feat2-desc':  '블록을 조립하고 실행을 누르면 에이전트가 게임 속에서 즉시 반응',
     'feat3-title': '예측 불가 에이전트',
     'feat3-desc':  '에이전트가 항상 완벽하게 명령을 따르지 않음 — 그것도 게임의 재미이자 도전',
-    'feat4-title': '12차시 커리큘럼',
-    'feat4-desc':  '이동 → 꽃 심기 → 반복 → 조건 → 함수, 나만의 정원을 완성하며 익히는 12개의 점진적인 수업',
+    'feat4-title': '성장형 커리큘럼',
+    'feat4-desc':  '이동 → 꽃 심기 → 반복 → 조건 → 함수, 나만의 정원을 완성하며 익히는 점진적인 수업',
 
     // Home — Difference
     'diff-label': '다른 점',
@@ -94,10 +94,10 @@ const T = {
     // About — Roblox Stats
     'roblox-label': '왜 로블록스인가',
     'roblox-title': '세계에서 가장 큰<br />어린이 게임 플랫폼',
-    'stat1-num':   '8,800만+',
+    'stat1-num':   '1억 3,200만+',
     'stat1-label': '일간 활성 사용자(DAU)',
     'stat2-num':   '17세 이하',
-    'stat2-label': '전체 사용자의 약 60%',
+    'stat2-label': '전체 사용자의 약 73%',
     'stat3-num':   '1위',
     'stat3-label': '어린이·청소년 게임 플랫폼',
     'stat4-num':   '200+',
@@ -107,8 +107,8 @@ const T = {
     // About — Team
     'team-label': '팀',
     'team-title': '만드는 사람들',
-    'ceo-name':  '최강민',
-    'ceo-role':  'Co-Founder & CEO',
+    'ceo-name':  '정채희',
+    'ceo-role':  'Director',
     'ceo-desc':  '비즈니스 전략, 커리큘럼 설계, 파일럿 운영을 총괄합니다.',
     'cto-name':  '개발 총괄',
     'cto-role':  'Co-Founder & CTO',
@@ -203,13 +203,13 @@ const T = {
     // Guide — Hero
     'guide-hero-label': 'Guide',
     'guide-hero-title': '선생님을 위한<br /><span class="highlight">체험학습 매뉴얼</span>',
-    'guide-hero-sub':   'Code Builder 12차시 커리큘럼으로 코딩 수업을 준비하는 방법',
+    'guide-hero-sub':   'Code Builder 커리큘럼으로 코딩 수업을 준비하는 방법',
 
     // Guide — Intro
     'guide-intro-label': '가이드',
     'guide-intro-title': 'Code Builder로<br />코딩 수업을 시작하세요',
     'guide-intro-p1': 'Code Builder는 로블록스 플레이 도중 블록 코딩 창을 열어 에이전트에게 명령을 내리는 인게임 코딩 교육 플랫폼입니다. 별도 프로그램 설치 없이, 학생들은 이미 익숙한 로블록스 화면에서 바로 코딩을 시작할 수 있습니다.',
-    'guide-intro-p2': '이 매뉴얼은 초·중등 교사와 코딩 강사가 12차시 커리큘럼을 체험학습·방과후 수업에 활용할 때 참고할 수 있도록 준비물, 진행 방법, 차시별 학습목표를 정리했습니다.',
+    'guide-intro-p2': '이 매뉴얼은 초·중등 교사와 코딩 강사가 커리큘럼을 체험학습·방과후 수업에 활용할 때 참고할 수 있도록 준비물, 진행 방법, 단계별 학습목표를 정리했습니다.',
 
     // Guide — Prep
     'guide-prep-label': '수업 준비',
@@ -257,9 +257,16 @@ const T = {
     'block7-desc':  'Function · 미리 만들어 둔 함수를 실행',
 
     // Guide — Curriculum
-    'guide-curriculum-label': '12차시 커리큘럼',
-    'guide-curriculum-title': '차시별 학습목표 &amp; 진행 조건',
-    'guide-curriculum-note': '각 차시는 50분 기준입니다. 학생이 골 타일에 도달하거나 목표 개수의 꽃을 심으면 시스템이 자동으로 다음 차시 맵으로 이동시킵니다 — 교사가 진행을 일일이 체크하지 않아도 됩니다.',
+    'guide-curriculum-label': '이동 → 꽃 심기 → 반복 → 조건 → 함수',
+    'guide-curriculum-title': '단계별 학습목표 &amp; 진행 조건',
+    'guide-curriculum-note': '학생이 골 타일에 도달하거나 목표 개수의 꽃을 심으면 시스템이 자동으로 다음 맵으로 이동시킵니다 — 교사가 진행을 일일이 체크하지 않아도 됩니다. 커리큘럼은 나만의 정원을 완성해가는 점진적인 수업으로, 앞으로도 계속 확장·업데이트될 예정입니다.',
+
+    'stage1-label': 'Stage 1 · 이동',
+    'stage2-label': 'Stage 2 · 꽃 심기',
+    'stage3-label': 'Stage 3 · 반복',
+    'stage4-label': 'Stage 4 · 조건',
+    'stage5-label': 'Stage 5 · 함수',
+    'stage6-label': 'Final · 나만의 정원',
 
     'gl1-title': '코드빌더 시작하기',
     'gl1-goal':  '블록 코드로 캐릭터를 이동시킬 수 있다',
@@ -425,8 +432,8 @@ const T = {
     'feat2-desc':  'Assemble blocks and press Run — your agent reacts in the game world instantly',
     'feat3-title': 'Unpredictable Agent',
     'feat3-desc':  'Your agent won\'t always follow commands perfectly — that\'s part of the fun and the challenge',
-    'feat4-title': '12-Lesson Curriculum',
-    'feat4-desc':  'Movement → planting → loops → conditionals → functions — 12 progressive lessons that build toward your own garden',
+    'feat4-title': 'Progressive Curriculum',
+    'feat4-desc':  'Movement → planting → loops → conditionals → functions — a progressive course that builds toward your own garden',
 
     // Home — Difference
     'diff-label': 'What\'s Different',
@@ -481,10 +488,10 @@ const T = {
     // About — Roblox Stats
     'roblox-label': 'Why Roblox',
     'roblox-title': 'The World\'s Largest<br />Children\'s Gaming Platform',
-    'stat1-num':   '88M+',
+    'stat1-num':   '132M+',
     'stat1-label': 'Daily Active Users (DAU)',
     'stat2-num':   'Under 17',
-    'stat2-label': '~60% of all users',
+    'stat2-label': '~73% of all users',
     'stat3-num':   '#1',
     'stat3-label': 'Children & Teen Platform',
     'stat4-num':   '200+',
@@ -494,8 +501,8 @@ const T = {
     // About — Team
     'team-label': 'Team',
     'team-title': 'The People Behind It',
-    'ceo-name':  'Kangmin Choi',
-    'ceo-role':  'Co-Founder & CEO',
+    'ceo-name':  'Chaehee Jeong',
+    'ceo-role':  'Director',
     'ceo-desc':  'Leads business strategy, curriculum design, and pilot operations.',
     'cto-name':  'Dev Lead',
     'cto-role':  'Co-Founder & CTO',
@@ -590,13 +597,13 @@ const T = {
     // Guide — Hero
     'guide-hero-label': 'Guide',
     'guide-hero-title': 'A Field-Trip Manual<br /><span class="highlight">for Teachers</span>',
-    'guide-hero-sub':   'How to run a coding class with the Code Builder 12-lesson curriculum',
+    'guide-hero-sub':   'How to run a coding class with the Code Builder curriculum',
 
     // Guide — Intro
     'guide-intro-label': 'Guide',
     'guide-intro-title': 'Start Teaching<br />with Code Builder',
     'guide-intro-p1': 'Code Builder is an in-game coding education platform where students open a block coding window during Roblox gameplay and give commands to their agent. With no separate install, students can start coding right inside a screen they already know.',
-    'guide-intro-p2': 'This manual gives elementary and middle school teachers and coding instructors what they need to run the 12-lesson curriculum as a field trip or after-school class — what to prepare, how to run it, and each lesson\'s learning goal.',
+    'guide-intro-p2': 'This manual gives elementary and middle school teachers and coding instructors what they need to run the curriculum as a field trip or after-school class — what to prepare, how to run it, and each stage\'s learning goal.',
 
     // Guide — Prep
     'guide-prep-label': 'Before Class',
@@ -644,9 +651,16 @@ const T = {
     'block7-desc':  'Function · Runs a previously defined function',
 
     // Guide — Curriculum
-    'guide-curriculum-label': '12-Lesson Curriculum',
-    'guide-curriculum-title': 'Learning Goals &amp; Progress Conditions',
-    'guide-curriculum-note': 'Each lesson runs about 50 minutes. When a student reaches the goal tile or plants the target number of flowers, the system automatically advances them to the next lesson\'s map — no manual checking required.',
+    'guide-curriculum-label': 'Move → Plant → Repeat → Condition → Function',
+    'guide-curriculum-title': 'Stage Learning Goals &amp; Progress Conditions',
+    'guide-curriculum-note': 'When a student reaches the goal tile or plants the target number of flowers, the system automatically advances them to the next map — no manual checking required. The curriculum is a gradual course toward completing your own garden, and it will keep expanding and improving over time.',
+
+    'stage1-label': 'Stage 1 · Move',
+    'stage2-label': 'Stage 2 · Plant',
+    'stage3-label': 'Stage 3 · Repeat',
+    'stage4-label': 'Stage 4 · Condition',
+    'stage5-label': 'Stage 5 · Function',
+    'stage6-label': 'Final · Your Own Garden',
 
     'gl1-title': 'Getting Started with Code Builder',
     'gl1-goal':  'Can move the character using block code',
