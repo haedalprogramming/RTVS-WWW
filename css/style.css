@@ -400,9 +400,7 @@ kbd { display: inline-block; padding: 2px 8px; background: var(--bg3); border: 1
   flex-shrink: 0; width: 96px; height: 96px;
   border-radius: 20px; background: var(--blue-glow);
   border: 1px solid rgba(59,130,246,.3);
-  display: flex; align-items: center; justify-content: center;
-  font-size: .9rem; font-weight: 800; color: var(--blue); text-align: center;
-  line-height: 1.2;
+  object-fit: contain; padding: 10px;
 }
 .pilot-text h3 { font-size: 1.1rem; font-weight: 700; margin-bottom: 8px; }
 .pilot-text p { font-size: .875rem; color: var(--text-muted); margin-bottom: 16px; }

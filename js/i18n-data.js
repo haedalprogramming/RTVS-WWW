@@ -19,6 +19,7 @@ const T = {
     'img-alt-world': 'Code Builder 게임 월드',
     'img-alt-about-world': 'Code Builder 월드',
     'img-alt-guide-preview': 'Code Builder 수업 화면',
+    'img-alt-pilot-logo': '해달에듀',
     'nav-toggle-aria': '메뉴 열기',
 
     // Home — Hero
@@ -117,7 +118,6 @@ const T = {
     // About — Pilot
     'pilot-label':     '파일럿',
     'pilot-title':     '현재 운영 중',
-    'pilot-logo':      '해달에듀',
     'pilot-card-title': '해달에듀와 함께하는 파일럿 프로그램',
     'pilot-card-desc':  '해달에듀(HaedalEdu)와 협력하여 실제 학생들을 대상으로 Code Builder 커리큘럼을 운영 중입니다. 현장 피드백을 바탕으로 콘텐츠를 지속적으로 개선하고 있습니다.',
     'pilot-card-btn':   '제휴 문의하기',
@@ -413,6 +413,7 @@ const T = {
     'img-alt-world': 'Code Builder game world',
     'img-alt-about-world': 'Code Builder game world',
     'img-alt-guide-preview': 'Code Builder classroom screen',
+    'img-alt-pilot-logo': 'HaedalEdu',
     'nav-toggle-aria': 'Open menu',
 
     // Home — Hero
@@ -511,7 +512,6 @@ const T = {
     // About — Pilot
     'pilot-label':     'Pilot',
     'pilot-title':     'Currently Running',
-    'pilot-logo':      'HaedalEdu',
     'pilot-card-title': 'Pilot Program with HaedalEdu',
     'pilot-card-desc':  'In partnership with HaedalEdu, we\'re running the Code Builder curriculum with real students. We continuously improve content based on on-site feedback.',
     'pilot-card-btn':   'Partnership Inquiry',
