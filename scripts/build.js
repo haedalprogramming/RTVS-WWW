@@ -177,7 +177,7 @@ function localizeAttr(html, dict, tagPattern, dataAttr, targetAttr) {
 function localizePlaceholders(html, dict) {
   html = localizeAttr(html, dict, 'input|textarea', 'data-i18n-ph', 'placeholder');
   html = localizeAttr(html, dict, 'img', 'data-i18n-alt', 'alt');
-  html = localizeAttr(html, dict, 'button', 'data-i18n-aria', 'aria-label');
+  html = localizeAttr(html, dict, 'button|video', 'data-i18n-aria', 'aria-label');
   return html;
 }
 
